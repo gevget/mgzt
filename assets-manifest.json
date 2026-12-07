@@ -1,0 +1,30 @@
+{
+  "generatedFor": "Медицинская газета · демонстрационный frontend",
+  "license": "Unsplash License",
+  "licenseUrl": "https://unsplash.com/license",
+  "brandAssets": [
+    { "file": "public/assets/logo-medgazeta-horizontal.png", "source": "image 183271.png (загруженный заказчиком файл, 198×60 px)", "usage": "Основной логотип шапки и подвала; пропорции не изменены" },
+    { "file": "public/assets/logo-medgazeta.png", "source": "assets/logo-concept-08.png", "usage": "Сохранённый ранний концепт; в интерфейсе больше не используется" }
+  ],
+  "assets": [
+    { "file": "public/assets/editorial/lead-clinician.jpg", "credit": "Vitaly Gariev", "source": "https://unsplash.com/photos/doctor-typing-on-computer-in-office-vHm47nsCBkM", "usage": "Карусель" },
+    { "file": "public/assets/editorial/clinician-team-scan.jpg", "credit": "Vitaly Gariev", "source": "https://unsplash.com/photos/two-doctors-looking-at-a-medical-scan-on-tablet-vJHBwF4-DW0", "usage": "Карусель" },
+    { "file": "public/assets/editorial/professor-lecture.jpg", "credit": "Vitaly Gariev", "source": "https://unsplash.com/photos/professor-lecturing-to-students-in-a-classroom-setting-vyuiyIyboc0", "usage": "Карусель" },
+    { "file": "public/assets/editorial/cleanroom-research.jpg", "credit": "TECNIC Bioprocess Solutions", "source": "https://unsplash.com/photos/a-scientist-works-in-a-lab-hood-conducting-research-wR7Nyhx0QVM", "usage": "Карусель; новые технологии" },
+    { "file": "public/assets/editorial/patient-xray.jpg", "credit": "Vitaly Gariev", "source": "https://unsplash.com/photos/doctor-shows-x-ray-scan-to-an-elderly-patient-Tn0fjekZemA", "usage": "Главная новость" },
+    { "file": "public/assets/editorial/desk-stethoscope.jpg", "credit": "Vitaly Gariev", "source": "https://unsplash.com/photos/doctor-typing-on-keyboard-with-stethoscope-nearby-FQQoUPVb_1c", "usage": "Вторичная новость" },
+    { "file": "public/assets/editorial/mri-tablet.jpg", "credit": "Vitaly Gariev", "source": "https://unsplash.com/photos/doctor-examining-mri-scans-on-a-tablet-screen-Wz4Mx3JbnzE", "usage": "Вторичная новость" },
+    { "file": "public/assets/editorial/medical-notes.jpg", "credit": "Vitaly Gariev", "source": "https://unsplash.com/photos/doctor-writing-on-clipboard-in-office-xDNwySMfR5I", "usage": "Выбор редакции" },
+    { "file": "public/assets/editorial/patient-consult.jpg", "credit": "Vitaly Gariev", "source": "https://unsplash.com/photos/doctor-consults-with-patient-in-modern-office-7-l5EL7YHI4", "usage": "Тренды" },
+    { "file": "public/assets/editorial/lab-pipette.jpg", "credit": "Nathan Rimoux", "source": "https://unsplash.com/photos/scientist-is-using-a-pipette-in-a-laboratory-lgkareDEqKg", "usage": "Тренды" },
+    { "file": "public/assets/editorial/library-books.jpg", "credit": "Zoshua Colah", "source": "https://unsplash.com/photos/a-library-filled-with-numerous-books-D986zlYJSAc", "usage": "Тренды" },
+    { "file": "public/assets/editorial/editorial-notebook.jpg", "credit": "Kelly Sikkema", "source": "https://unsplash.com/photos/an-open-notebook-and-pens-on-a-desk-hBdaqrr5Z3k", "usage": "Тренды" },
+    { "file": "public/assets/editorial/students-lecture.jpg", "credit": "Vitaly Gariev", "source": "https://unsplash.com/photos/students-listen-to-a-lecture-in-a-classroom-8c0ndhIXDzQ", "usage": "Статьи" },
+    { "file": "public/assets/editorial/microscope-research.jpg", "credit": "Bermix Studio", "source": "https://unsplash.com/photos/a-person-using-a-microscope-to-examine-a-piece-of-metal-JlVqUaGW2A0", "usage": "Статьи" },
+    { "file": "public/assets/editorial/library-reading-room.jpg", "credit": "T (@tanyabarrow)", "source": "https://unsplash.com/photos/curved-library-shelves-filled-with-books-p3uwa0zddxM", "usage": "Статьи" },
+    { "file": "public/assets/editorial/cdc-pipette.jpg", "credit": "CDC", "source": "https://unsplash.com/photos/person-using-pipette-in-laboratory-wDxFn_dBEC0", "usage": "Статьи" },
+    { "file": "public/assets/editorial/lab-device.jpg", "credit": "Malcolm Choong", "source": "https://unsplash.com/photos/a-scientist-works-with-a-complex-laboratory-device-VnLPHpy7PDs", "usage": "Новые технологии" },
+    { "file": "public/assets/editorial/researcher-lab.jpg", "credit": "Chidera Faustina Okeke", "source": "https://unsplash.com/photos/young-woman-in-lab-coat-working-with-equipment-Vo-yfAZmoAs", "usage": "Новые технологии" },
+    { "file": "public/assets/editorial/doctor-portrait.jpg", "credit": "Vitaly Gariev", "source": "https://unsplash.com/photos/doctor-wearing-a-white-coat-sits-at-a-desk-XuB10o8080c", "usage": "О газете" }
+  ]
+}
